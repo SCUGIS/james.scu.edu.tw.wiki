@@ -18,7 +18,7 @@
 	* 徐震個人史(不同人)(時間、標題、內容)
 	* 社會福利史(時間、標題、內容)
 	* 台灣大事記(時間、標題、內容)
-* [Timeline Demo] (https://oxy.casehsu.org/timeline/)
+* [Timeline Demo](https://oxy.casehsu.org/timeline/)
 
 ### 關係圖
 * 社會網絡 [SNA]()
